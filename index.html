@@ -3,10 +3,109 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Minhas Histórias</title>
+  <title>Cleron O Andarilho</title>
+  <style>
+    body {
+      font-family: Georgia, serif;
+      background-color: #141414;
+      color: #e6e6e6;
+      max-width: 650px;
+      margin: 50px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    header img {
+      width: 140px;
+      height: 140px;
+      object-fit: cover;
+      border-radius: 50%; /* Deixa redonda. Se quiser quadrada, apague esta linha */
+      border: 2px solid #333;
+      margin-bottom: 15px;
+    }
+    h1 {
+      font-size: 1.8rem;
+      margin: 0 0 8px 0;
+      letter-spacing: 0.5px;
+    }
+    .subtitulo {
+      color: #999;
+      font-family: sans-serif;
+      font-size: 0.95rem;
+      margin: 0;
+    }
+    h2 {
+      font-family: sans-serif;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: #888;
+      border-bottom: 1px solid #2a2a2a;
+      padding-bottom: 8px;
+      margin-top: 35px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    li {
+      margin: 14px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 15px;
+    }
+    a {
+      color: #e6e6e6;
+      text-decoration: none;
+      border-bottom: 1px solid #444;
+      padding-bottom: 2px;
+    }
+    a:hover {
+      color: #ffffff;
+      border-bottom-color: #ffffff;
+    }
+    .data {
+      font-family: sans-serif;
+      font-size: 0.85rem;
+      color: #777;
+      white-space: nowrap;
+    }
+  </style>
 </head>
-<body style="font-family: sans-serif; max-width: 700px; margin: 40px auto; padding: 0 20px; background: #121212; color: #f0f0f0;">
-  <h1>No ar!</h1>
-  <p>Meu espaço gratuito no GitHub Pages já está funcionando.</p>
+<body>
+
+  <header>
+    <!-- Troque "perfil.png" pelo nome exato da imagem que você subiu -->
+    <img src="perfil.png" alt="Imagem principal">
+    <h1>Seu Título Aqui</h1>
+    <p class="subtitulo">Uma frase curta ou descrição do seu espaço.</p>
+  </header>
+
+  <main>
+    <h2>Histórias & Fanfics</h2>
+    <ul>
+      <li>
+        <a href="historia-1.html">Título da Primeira História — Capítulo 1</a>
+        <span class="data">09 Dez 2026</span>
+      </li>
+      <li>
+        <a href="historia-2.html">Título de Outra História</a>
+        <span class="data">05 Dez 2026</span>
+      </li>
+    </ul>
+
+    <h2>Notícias & Notas</h2>
+    <ul>
+      <li>
+        <a href="nota-1.html">Aviso de lançamento ou atualização</a>
+        <span class="data">01 Dez 2026</span>
+      </li>
+    </ul>
+  </main>
+
 </body>
 </html>
